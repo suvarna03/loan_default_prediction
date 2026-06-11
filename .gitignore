@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+
+# Model Files
+artifacts/
+
+# Environment Variables
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
